@@ -1,0 +1,20 @@
+{
+  "name": "slangpy",
+  "package": "slangpy",
+  "version": "1.0.0",
+  "title": "مكتبة slangpy — مكتبة slangpy للغة APL للغة APL",
+  "description": "مكتبة slangpy للغة APL. كلمات عربية للغة APL تلف حزمة slangpy.",
+  "entry": "slangpy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "slangpy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "slangpy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-slangpy"
+}
