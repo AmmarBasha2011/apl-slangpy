@@ -3,7 +3,7 @@
  "package": "slangpy",
  "version": "1.0.0",
  "title": "مكتبة slangpy للغة APL",
- "description": "مكتبة slangpy للغة APL. كلمات عربية للغة APL تلف حزمة slangpy.",
+ "description": "استدعاء دوال Slang من بايثون بأسماء عربية: الواجهات والتمايز التلقائي.",
  "entry": "slangpy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
