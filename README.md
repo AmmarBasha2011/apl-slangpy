@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة slangpy للغة APL
 
 مكتبة slangpy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `slangpy`.
